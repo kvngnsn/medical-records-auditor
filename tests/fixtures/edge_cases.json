@@ -1,0 +1,12 @@
+{
+  "line_items": [
+    {"provider": "Harrow Physical Therapy", "recordType": "BILLS", "dateOfService": "2026-02-01", "cptCodes": "97110", "treatment": "Therapeutic exercise", "amount": 120, "paidAmount": 80, "adjustments": 20, "balanceDue": 20},
+    {"provider": "Harrow Physical Therapy", "recordType": "BILLS", "dateOfService": "2026-03-15", "cptCodes": "97110", "treatment": "Therapeutic exercise", "amount": "120.00", "insurancePaidAmount": 60, "patientPaidAmount": 20, "paidAmount": 90, "adjustments": 20, "balanceDue": 20},
+    {"provider": "Harrow Physical Therapy", "recordType": "BILLS", "dateOfService": "03/20/2026", "cptCodes": "97110", "treatment": "Therapeutic exercise", "amount": 120.5, "units": 1.5, "unitPrice": 80.333},
+    {"provider": "Ivy Ridge Imaging", "recordType": "BILL", "dateOfService": "2026-04-30", "cptCodes": ["72148"], "icd10": ["M54.50", "S33.5XXA"], "treatment": "MRI lumbar spine", "amount": 2800, "paidAmount": 0, "adjustments": 0, "balanceDue": 2800},
+    {"provider": "Ivy Ridge Imaging", "recordType": "LIEN", "assertedAmount": 1500, "negotiatedAmount": 900, "treatment": "Provider lien"},
+    {"provider": "Juniper Ambulance", "recordType": "BILL", "dateOfService": "2026-01-25", "amount": 900, "balanceDue": 900},
+    {"provider": "Keel Surgical", "recordType": "BILL", "dateOfService": "2026-05-01", "amount": null, "treatment": "Surgery"},
+    {"provider": "Harrow Physical Therapy", "recordType": "BILL", "dateOfService": "2026-03-15", "cptCodes": "97110", "treatment": "Therapeutic exercise", "amount": "120.00", "paidAmount": 0, "adjustments": 0, "balanceDue": 120, "units": "x", "reviewed": true, "meta": {"ignored": 1}}
+  ]
+}

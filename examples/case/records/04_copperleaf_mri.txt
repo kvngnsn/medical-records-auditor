@@ -1,0 +1,23 @@
+SYNTHETIC SAMPLE RECORD - FICTIONAL PATIENT, PROVIDERS AND EVENTS
+--- Page 1 ---
+COPPERLEAF IMAGING CENTER
+Diagnostic Radiology                     Phone 555-0145
+
+MRI CERVICAL SPINE WITHOUT CONTRAST
+Patient: Jordan A. Doe     DOB: 07/19/1988
+Exam date: 05/22/2026
+Ordering physician: Hollis Quade, MD
+Clinical history: Neck pain since motor vehicle collision 03/02/2026.
+
+FINDINGS:
+  Alignment normal. No fracture or bone marrow edema.
+  C5-C6: mild disc desiccation and loss of disc height with a small posterior disc
+  bulge. No spinal canal or foraminal stenosis. No cord signal abnormality.
+  Other levels unremarkable.
+
+IMPRESSION:
+  1. Mild degenerative disc disease at C5-C6 with a small posterior disc bulge.
+     Chronicity is indeterminate on this study.
+  2. No acute osseous injury.
+
+Report signed: Pell Haverford, MD   05/23/2026

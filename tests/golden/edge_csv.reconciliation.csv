@@ -1,0 +1,23 @@
+line_id,record_type,status,provider,account,date_of_service,cpt,icd10,description,units,unit_price,billed,insurance_paid,patient_paid,other_paid,paid,paid_total,adjustments,write_offs,balance,balance_computed,lien_asserted,lien_negotiated,evidence_check,flags,source_file,source_page,source_line
+X01,BILL,counted,Alder Creek Urgent Care,,2026-01-12,99213,S13.4XXA,Office visit,1,150.00,175.00,,,,,,,,,,,,,LINE_MATH,,,
+X02,PAYMENT,counted,Alder Creek Urgent Care,,,,,Payment,,,,100.00,20.00,,130.00,130.00,,,,,,,,PAYMENT_MATH,,,
+X03,BILL,counted,Alder Creek Urgent Care,AC-1,2026-01-12,99000,,Specimen handling,,,10.50,,,,,,,,,,,,,,,,
+X04,STATEMENT_TOTAL,cross-check,Alder Creek Urgent Care,,,,,Statement totals,,,195.50,,,,130.00,130.00,20.00,,35.50,,,,,TOTAL_MISMATCH,,,
+X05,BILL,counted,Birchline Hospital,BH-9,2026-02-20,,,Room and board,,,1000.00,,,,,,,,,,,,,CHARGE_WITHOUT_RECORD;DUPLICATE_CHARGE;REPEATED_EXTRACTION,bh_statement.pdf,1,3
+X06,BILL,repeated-extraction,Birchline Hospital,BH-9,2026-02-20,,,Room and board,,,1000.00,,,,,,,,,,,,,REPEATED_EXTRACTION,bh_statement.pdf,1,3
+X07,BILL,counted,Birchline Hospital,BH-9,2026-02-20,,,Room and board,,,1000.00,,,,,,,,,,,,,CHARGE_WITHOUT_RECORD;DUPLICATE_CHARGE,bh_statement_v2.pdf,1,3
+X08,BILL_SUMMARY,cross-check,Birchline Hospital,BH-9,,,,Ledger,,,2500.00,,,,,,,,,,,,keywords-only,SUMMARY_MISMATCH,ledger.pdf,2,
+X09,BILL_SUMMARY,primary,Cobalt Anesthesia,,,,,Account summary,,,800.00,,,,,,,,800.00,,,,failed,SUMMARY_ONLY;UNVERIFIED_SUMMARY,ledger.pdf,3,
+X10,BILL_SUMMARY,excluded,Birchline Hospital,BH-9,,,,Invoice total,,,2000.00,,,,,,,,,,,,failed,UNVERIFIED_SUMMARY,ledger.pdf,4,
+X11,STATEMENT_TOTAL,primary,Dunmore Labs,,,,,Statement totals,,,240.00,300.00,0.00,,300.00,300.00,0.00,,-60.00,,,,,NO_ITEMIZATION,,,
+X12,BILL,counted,Elmstead Chiropractic,,,98940,,Manipulation,,,,,,,,,,,,,,,,INVALID_AMOUNT;INVALID_DATE;MISSING_AMOUNT;MISSING_DOS,,,
+X13,BILL,counted,Elmstead Chiropractic,,2026-01-20,98940,,Chiropractic manipulation,,,65.00,,,,0.00,0.00,0.00,,65.00,65.00,,,,CHARGE_WITHOUT_RECORD,,,
+X14,RECORD,encounter,Elmstead Chiropractic,,2025-11-03,,,Chiropractic visit before the collision,,,,,,,,,,,,,,,,ENCOUNTER_BEFORE_LOSS;RECORD_WITHOUT_BILL,elm_notes.txt,1,
+X15,RECORD,record-amount,Fairmont Pain Clinic,,2026-04-25,,,Pain management consult,,,400.00,,,,,,,,,,,,,RECORD_AMOUNT_ONLY;TREATMENT_GAP,fpc.txt,1,
+X16,RECORD,encounter,Alder Creek Urgent Care,,2026-01-12,,,Urgent care visit,,,175.00,,,,,,,,,,,,,RECORD_AMOUNT_IGNORED;TREATMENT_GAP,ac.txt,1,
+X17,RECORD,encounter,Birchline Hospital,,,,,Discharge summary,,,,,,,,,,,,,,,,UNDATED_ENCOUNTER,bh_records.txt,4,
+X18,LIEN,lien-not-added,Gable State Medicaid,,,,,"Lien notice, amount not stated",,,,,,,,,,,,,,,,LIEN_AMOUNT_MISSING,gable.txt,1,
+X19,PAYMENT,counted,Elmstead Chiropractic,,,,,Patient payment,,,,,50.00,,,50.00,,,,,,,,PAYMENT_WITH_CHARGE,,,
+X20,BOGUS,ignored,Elmstead Chiropractic,,,,,Unknown row,,,10.00,,,,,,,,,,,,,INVALID_TYPE,,,
+X01#2,BILL,counted,Alder Creek Urgent Care,,2026-01-12,A4550,,"Supplies, ""kit"" line two",,,0.00,,,,,,,,,,,,,,,,
+X22,BILL,counted,Cobalt Anesthesia Group,,2026-02-20,00400,,Anesthesia services,,,800.00,,,,,,,,,,,,,CHARGE_WITHOUT_RECORD,,,

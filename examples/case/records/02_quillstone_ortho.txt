@@ -1,0 +1,57 @@
+SYNTHETIC SAMPLE RECORD - FICTIONAL PATIENT, PROVIDERS AND EVENTS
+--- Page 1 ---
+QUILLSTONE ORTHOPEDICS
+Hollis Quade, MD - Orthopedic Surgery          Phone 555-0123
+
+NEW PATIENT EVALUATION
+Patient: Jordan A. Doe     DOB: 07/19/1988     Date of visit: 03/09/2026
+
+HISTORY: Seen for neck pain and left shoulder pain following a rear-end motor vehicle
+collision on 03/02/2026. Evaluated at Bramblewood Emergency Hospital the same day; CT
+and x-rays negative. Pain 6/10, worse with turning the head and overhead reaching.
+Patient denies any prior injury or treatment to the neck or shoulder.
+
+EXAM: Cervical paraspinal spasm, rotation 50 degrees bilaterally with pain. Left
+shoulder tender over the deltoid, positive painful arc, strength 5/5.
+
+ASSESSMENT:
+  1. Cervical sprain (S13.4XXA)
+  2. Left shoulder pain after contusion (M25.512)
+
+PLAN: Physical therapy 2x/week for 6 weeks at Fernhollow Physical Therapy.
+Cyclobenzaprine 5 mg at bedtime as needed. Return in 2-3 weeks.
+--- Page 2 ---
+FOLLOW-UP VISIT
+Date of visit: 03/27/2026
+
+Patient attending PT and reports modest improvement. Neck pain 5/10. Shoulder pain
+intermittent. Exam: rotation 60 degrees bilaterally.
+
+PLAN: Continue PT. Return in 4-6 weeks; consider MRI if no further progress.
+--- Page 3 ---
+FOLLOW-UP VISIT
+Date of visit: 05/18/2026
+
+Patient missed several weeks of therapy in April and resumed PT on 05/14/2026. Neck pain
+persists at 5/10 with radiation toward the left trapezius. No arm weakness.
+
+CAUSATION: Within a reasonable degree of medical probability, the patient's cervical
+sprain and left shoulder contusion were caused by the motor vehicle collision of
+03/02/2026.
+
+PLAN: MRI cervical spine without contrast at Copperleaf Imaging Center. Continue PT.
+Return after MRI.
+--- Page 4 ---
+FOLLOW-UP / DISCHARGE VISIT
+Date of visit: 06/15/2026
+
+MRI of 05/22/2026 reviewed: mild degenerative disc disease at C5-C6 with a small
+posterior disc bulge; no cord compression. Neck pain now 2/10, shoulder pain resolved.
+
+ASSESSMENT: The degenerative changes at C5-C6 most likely predate the collision. The
+collision most likely aggravated them, producing the symptoms treated since 03/02/2026.
+
+PLAN: Discharged from orthopedic care. Home exercise program. Return as needed.
+No surgery recommended.
+
+Hollis Quade, MD

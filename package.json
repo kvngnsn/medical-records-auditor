@@ -1,0 +1,10 @@
+{
+  "name": "medical-records-auditor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Medical records and bill audit skill for personal-injury cases: deterministic ledger checks in Python and a browser demo.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/ledger.test.mjs"
+  }
+}

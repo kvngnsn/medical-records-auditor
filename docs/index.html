@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Medical Records Auditor</title>
+<meta name="description" content="Reconcile personal-injury medical bills in your browser: duplicate charges, math errors, charges without records, treatment gaps and a specials summary. Runs offline; files never leave the page.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Personal-injury medical specials</p>
+    <h1>Medical Records Auditor</h1>
+    <p class="lede">Reconcile medical bills line by line. Find duplicate charges, math errors, charges with no visit note, visits with no bill and gaps in treatment, then get a specials summary for the demand. Everything runs inside this page. Your files are never uploaded.</p>
+    <p class="notice"><strong>Not legal advice.</strong> Every output is a draft for attorney review. Check it against the source statements. The sample case is fictional.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel controls" aria-labelledby="h-input">
+    <h2 id="h-input">Input</h2>
+    <div class="control-row">
+      <button id="load-sample" class="btn primary" type="button">Load sample case</button>
+      <label class="btn file">Open CSV or JSON files
+        <input id="file-input" type="file" accept=".csv,.json,text/csv,application/json" multiple>
+      </label>
+    </div>
+    <div class="fields">
+      <label>Gap threshold (days)
+        <input id="gap-days" type="number" min="1" max="3650" step="1" value="30" inputmode="numeric">
+      </label>
+      <label>Date of loss
+        <input id="dol" type="date">
+      </label>
+      <button id="rerun" class="btn" type="button">Re-run</button>
+    </div>
+    <p class="hint">Columns are listed in the <a href="https://github.com/kvngnsn/medical-records-auditor/blob/main/references/line-items-schema.md">line-item schema</a>. Open the bill lines and the encounter rows together to check records against bills.</p>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <div id="results" hidden>
+    <section class="block" aria-labelledby="h-specials">
+      <div class="block-head">
+        <h2 id="h-specials">Specials summary</h2>
+        <p id="case-name" class="sub"></p>
+      </div>
+      <div id="tiles" class="tiles"></div>
+      <div class="resolve-box">
+        <h3>Resolve before the demand goes out</h3>
+        <ul id="resolve" class="resolve"></ul>
+      </div>
+      <p class="fine">Each charge is counted once: statement totals and consolidated summaries are cross-checks, never additions. Liens are claims, not charges, and are not added. Whether a demand presents billed or paid amounts depends on the jurisdiction's collateral-source and paid-versus-incurred rules. Verify before relying on either figure.</p>
+    </section>
+
+    <section class="block" aria-labelledby="h-timeline">
+      <div class="block-head">
+        <h2 id="h-timeline">Treatment timeline</h2>
+        <p id="timeline-sub" class="sub"></p>
+      </div>
+      <div id="timeline" class="timeline"></div>
+      <ul class="legend" aria-label="Timeline legend">
+        <li><span class="mk dot"></span>documented visit</li>
+        <li><span class="mk dot ring"></span>visit with no bill</li>
+        <li><span class="mk sq"></span>charge with no visit note</li>
+        <li><span class="mk band"></span>gap over threshold</li>
+        <li><span class="mk dol"></span>date of loss</li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="h-findings">
+      <div class="block-head">
+        <h2 id="h-findings">Findings</h2>
+        <div id="sev-filter" class="chips" role="group" aria-label="Filter by severity"></div>
+      </div>
+      <div id="findings"></div>
+    </section>
+
+    <section id="narrative-section" class="block" aria-labelledby="h-narrative" hidden>
+      <div class="block-head">
+        <h2 id="h-narrative">Record review findings</h2>
+        <p class="sub">From the worked example's narrative review (examples/expected). Claude writes these while reading the records; the browser does not compute them.</p>
+      </div>
+      <div id="narrative"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-ledger">
+      <div class="block-head">
+        <h2 id="h-ledger">Provider ledger</h2>
+        <p class="sub">"unknown" and "not listed" mean the bills do not state the figure. Neither is treated as zero.</p>
+      </div>
+      <div id="ledger"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-chron">
+      <div class="block-head">
+        <h2 id="h-chron">Chronology</h2>
+        <p id="chron-sub" class="sub"></p>
+      </div>
+      <div id="chronology"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-liens">
+      <div class="block-head">
+        <h2 id="h-liens">Liens and reimbursement claims</h2>
+        <p class="sub">An asserted amount is a claim. It is not an agreed payoff, a new charge or an addition to provider balances.</p>
+      </div>
+      <div id="liens"></div>
+    </section>
+
+    <section class="block" aria-labelledby="h-dl">
+      <div class="block-head"><h2 id="h-dl">Downloads</h2></div>
+      <div class="control-row">
+        <button class="btn" type="button" data-download="reconciliation.csv">reconciliation.csv</button>
+        <button class="btn" type="button" data-download="provider_ledger.csv">provider_ledger.csv</button>
+        <button class="btn" type="button" data-download="audit_result.json">audit_result.json</button>
+      </div>
+      <p class="fine">The same files <code>scripts/audit_ledger.py</code> writes. The browser and Python versions share one test suite.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Runs offline from static files. No network calls, no analytics, no storage. Medical records are protected health information: keep real files on your own machine.</p>
+    <p>Extracted from AttorneyOS, a Virginia personal-injury litigation app (2025–2026). Logic as of the AttorneyOS snapshot, Nov 2026. MIT License.</p>
+  </div>
+</footer>
+
+<script src="ledger.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

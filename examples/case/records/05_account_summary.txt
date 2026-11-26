@@ -1,0 +1,14 @@
+SYNTHETIC SAMPLE RECORD - FICTIONAL PATIENT, PROVIDERS AND EVENTS
+--- Page 1 ---
+BRAMBLEWOOD EMERGENCY HOSPITAL - PATIENT FINANCIAL SERVICES
+Phone 555-0111
+
+CONSOLIDATED ACCOUNT STATEMENT
+Patient: Jordan A. Doe          Statement date: 07/06/2026
+
+This consolidated statement reconciles the provider accounts listed below.
+
+Account     Service date   Charges     Insurance paid   Patient paid   Adjustments   Balance
+BEH-55012   03/02/2026     4,743.00    2,180.00         150.00         2,213.00      200.00
+
+Totals                     4,743.00    2,180.00         150.00         2,213.00      200.00

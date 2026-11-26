@@ -1,0 +1,17 @@
+{
+  "example": {
+    "inputs": ["examples/case/bills.csv", "examples/case/encounters.csv"],
+    "gap_days": 30,
+    "date_of_loss": "2026-03-02"
+  },
+  "edge_csv": {
+    "inputs": ["tests/fixtures/edge_cases.csv"],
+    "gap_days": 30,
+    "date_of_loss": "2026-01-10"
+  },
+  "edge_json": {
+    "inputs": ["tests/fixtures/edge_cases.json"],
+    "gap_days": 20,
+    "date_of_loss": "2026-01-01"
+  }
+}

@@ -1,0 +1,9 @@
+line_id,record_type,status,provider,account,date_of_service,cpt,icd10,description,units,unit_price,billed,insurance_paid,patient_paid,other_paid,paid,paid_total,adjustments,write_offs,balance,balance_computed,lien_asserted,lien_negotiated,evidence_check,flags,source_file,source_page,source_line
+R001,BILL,counted,Harrow Physical Therapy,,2026-02-01,97110,,Therapeutic exercise,,,120.00,,,,80.00,80.00,20.00,,20.00,20.00,,,,TREATMENT_GAP,,,
+R002,BILL,counted,Harrow Physical Therapy,,2026-03-15,97110,,Therapeutic exercise,,,120.00,60.00,20.00,,90.00,90.00,20.00,,20.00,10.00,,,,BALANCE_MATH;DUPLICATE_CHARGE;PAYMENT_MATH;TREATMENT_GAP,,,
+R003,BILL,counted,Harrow Physical Therapy,,2026-03-20,97110,,Therapeutic exercise,1.5,80.33,120.50,,,,,,,,,,,,,TREATMENT_GAP,,,
+R004,BILL,counted,Ivy Ridge Imaging,,2026-04-30,72148,M54.50; S33.5XXA,MRI lumbar spine,,,2800.00,,,,0.00,0.00,0.00,,2800.00,2800.00,,,,TREATMENT_GAP,,,
+R005,LIEN,lien-not-added,Ivy Ridge Imaging,,,,,Provider lien,,,,,,,,,,,,,1500.00,900.00,,,,,
+R006,BILL,counted,Juniper Ambulance,,2026-01-25,,,,,,900.00,,,,,,,,900.00,,,,,INITIAL_TREATMENT_DELAY,,,
+R007,BILL,counted,Keel Surgical,,2026-05-01,,,Surgery,,,,,,,,,,,,,,,,MISSING_AMOUNT,,,
+R008,BILL,counted,Harrow Physical Therapy,,2026-03-15,97110,,Therapeutic exercise,,,120.00,,,,0.00,0.00,0.00,,120.00,120.00,,,,DUPLICATE_CHARGE;INVALID_AMOUNT;TREATMENT_GAP,,,

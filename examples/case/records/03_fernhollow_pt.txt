@@ -1,0 +1,42 @@
+SYNTHETIC SAMPLE RECORD - FICTIONAL PATIENT, PROVIDERS AND EVENTS
+--- Page 1 ---
+FERNHOLLOW PHYSICAL THERAPY
+Mara Ostrowe, PT, DPT                  Phone 555-0134
+
+INITIAL EVALUATION
+Patient: Jordan A. Doe     DOB: 07/19/1988     Date of service: 03/16/2026
+Referred by: Hollis Quade, MD (Quillstone Orthopedics)
+
+SUBJECTIVE: Neck pain and left shoulder pain since a rear-end collision on 03/02/2026.
+Pain 6/10. Difficulty sleeping and with computer work.
+
+PRIOR HISTORY: Patient reports a prior episode of neck and low back pain after a lifting
+incident at work in 2023, treated with chiropractic care at Tidewell Chiropractic for
+about 6 weeks. States those symptoms fully resolved before this collision.
+
+OBJECTIVE: Cervical rotation 50 degrees right, 45 degrees left. Neck Disability Index
+42%. Left shoulder flexion 150 degrees with pain.
+
+ASSESSMENT: Cervical strain and left shoulder pain limiting work and sleep.
+PLAN: 2x/week for 6 weeks: therapeutic exercise, manual therapy, home program.
+--- Page 2 ---
+DAILY NOTES
+03/19/2026  Therapeutic exercise 30 min, manual therapy 15 min. Pain 6/10.
+03/23/2026  Therapeutic exercise 30 min, manual therapy 15 min. Pain 5/10.
+03/26/2026  Therapeutic exercise 30 min, manual therapy 15 min. Pain 5/10.
+--- Page 3 ---
+03/30/2026  Therapeutic exercise 30 min, manual therapy 15 min. Pain 4/10.
+
+RE-EVALUATION
+Date of service: 05/14/2026
+Patient missed scheduled visits from 04/02/2026 to 05/12/2026 because of childcare and
+work schedule conflicts. Reports continued neck pain at home, doing the home program
+3-4 times a week. Pain 5/10. Cervical rotation 55 degrees bilaterally. NDI 34%.
+Plan: resume 1-2x/week for 4 weeks.
+--- Page 4 ---
+DAILY NOTES
+05/21/2026  Therapeutic exercise 30 min, manual therapy 15 min. Pain 4/10.
+05/28/2026  Therapeutic exercise 30 min, manual therapy 15 min. Pain 3/10.
+Patient to continue home program; next visit to be scheduled.
+
+Mara Ostrowe, PT, DPT

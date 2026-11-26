@@ -1,0 +1,15 @@
+line_id,record_type,provider,date_of_service,icd10,description,source_file,source_page
+E01,RECORD,Bramblewood Emergency Hospital,2026-03-02,S13.4XXA; S40.012A,"ER visit after rear-end collision: cervical sprain, left shoulder contusion; CT neck and shoulder x-ray negative; ketorolac IM",01_bramblewood_er.txt,1-2
+E02,RECORD,Quillstone Orthopedics,2026-03-09,S13.4XXA; M25.512,Orthopedic new patient evaluation; denies prior neck or shoulder injury; PT ordered,02_quillstone_ortho.txt,1
+E03,RECORD,Fernhollow Physical Therapy,2026-03-16,,PT initial evaluation; reports 2023 neck and low back episode treated by a chiropractor,03_fernhollow_pt.txt,1
+E04,RECORD,Fernhollow Physical Therapy,2026-03-19,,PT daily note,03_fernhollow_pt.txt,2
+E05,RECORD,Fernhollow Physical Therapy,2026-03-23,,PT daily note,03_fernhollow_pt.txt,2
+E06,RECORD,Fernhollow Physical Therapy,2026-03-26,,PT daily note,03_fernhollow_pt.txt,2
+E07,RECORD,Quillstone Orthopedics,2026-03-27,,Orthopedic follow-up; continue PT,02_quillstone_ortho.txt,2
+E08,RECORD,Fernhollow Physical Therapy,2026-03-30,,PT daily note,03_fernhollow_pt.txt,3
+E09,RECORD,Fernhollow Physical Therapy,2026-05-14,,PT re-evaluation; visits missed 04/02-05/12 (childcare and work),03_fernhollow_pt.txt,3
+E10,RECORD,Quillstone Orthopedics,2026-05-18,,Orthopedic follow-up; causation opinion; MRI ordered,02_quillstone_ortho.txt,3
+E11,RECORD,Fernhollow Physical Therapy,2026-05-21,,PT daily note,03_fernhollow_pt.txt,4
+E12,RECORD,Copperleaf Imaging Center,2026-05-22,,"MRI cervical spine: mild degenerative disc disease C5-C6, small bulge, chronicity indeterminate (report signed 05/23)",04_copperleaf_mri.txt,1
+E13,RECORD,Fernhollow Physical Therapy,2026-05-28,,PT daily note,03_fernhollow_pt.txt,4
+E14,RECORD,Quillstone Orthopedics,2026-06-15,,Orthopedic discharge; degenerative changes likely predate the collision and were aggravated by it,02_quillstone_ortho.txt,4

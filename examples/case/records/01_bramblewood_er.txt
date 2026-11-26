@@ -1,0 +1,42 @@
+SYNTHETIC SAMPLE RECORD - FICTIONAL PATIENT, PROVIDERS AND EVENTS
+--- Page 1 ---
+BRAMBLEWOOD EMERGENCY HOSPITAL
+Emergency Department Physician Record
+Phone 555-0110
+
+Patient: Jordan A. Doe          DOB: 07/19/1988          MRN: BEH-000417
+Date of service: 03/02/2026     Arrival: 18:42 by private vehicle
+Attending: Avery Lindqvist, MD
+
+CHIEF COMPLAINT: Neck pain and left shoulder pain after motor vehicle collision.
+
+HISTORY OF PRESENT ILLNESS: 37-year-old restrained driver, stopped at a red light,
+rear-ended by another vehicle at moderate speed about one hour before arrival. Airbags
+did not deploy. Denies loss of consciousness. Reports immediate neck stiffness and pain
+in the left shoulder where it struck the door. Pain 7/10.
+
+PAST MEDICAL HISTORY: None reported.
+MEDICATIONS: None.  ALLERGIES: NKDA.
+
+PHYSICAL EXAM: Alert and oriented. Paraspinal tenderness C4-C7, no midline step-off.
+Range of motion of the neck limited by pain. Left shoulder: tenderness and mild swelling
+over the lateral deltoid, full passive range of motion, neurovascularly intact.
+--- Page 2 ---
+DIAGNOSTICS:
+  CT cervical spine without contrast: no acute fracture or malalignment.
+  X-ray left shoulder, 2 views: no fracture or dislocation.
+
+TREATMENT: Ketorolac 30 mg IM given in the department.
+
+DIAGNOSES:
+  1. Sprain of ligaments of cervical spine, initial encounter (S13.4XXA)
+  2. Contusion of left shoulder, initial encounter (S40.012A)
+
+ASSESSMENT: Mechanism and exam are consistent with acute cervical strain and left
+shoulder contusion from today's collision.
+
+DISPOSITION: Discharged home in stable condition. Ice, NSAIDs, soft activity.
+Follow up with primary care (Juniper Family Medicine) in 3-5 days.
+Return precautions reviewed.
+
+Electronically signed: Avery Lindqvist, MD   03/02/2026 21:15

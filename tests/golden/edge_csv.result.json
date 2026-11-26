@@ -1,0 +1,1563 @@
+{
+  "counts": {
+    "by_severity": {
+      "high": 10,
+      "info": 4,
+      "low": 5,
+      "medium": 14
+    },
+    "findings": 33,
+    "lines": 22
+  },
+  "encounter_basis": "records",
+  "encounters": [
+    {
+      "date": "2025-11-03",
+      "description": "Chiropractic visit before the collision",
+      "line_ids": [
+        "X14"
+      ],
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "source_file": "elm_notes.txt",
+      "source_page": "1"
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Urgent care visit",
+      "line_ids": [
+        "X16"
+      ],
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "source_file": "ac.txt",
+      "source_page": "1"
+    },
+    {
+      "date": "2026-04-25",
+      "description": "Pain management consult",
+      "line_ids": [
+        "X15"
+      ],
+      "provider": "Fairmont Pain Clinic",
+      "provider_key": "fairmontpainclinic",
+      "source_file": "fpc.txt",
+      "source_page": "1"
+    }
+  ],
+  "findings": [
+    {
+      "amount": 200000,
+      "code": "CHARGE_WITHOUT_RECORD",
+      "date": "2026-02-20",
+      "id": "F01",
+      "line_ids": [
+        "X05",
+        "X07"
+      ],
+      "message": "No clinical record supplied for Birchline Hospital on 2026-02-20 to support 2 billed line(s) totaling $2,000.00. No dated records from this provider were supplied. Request the visit note, or dispute the charge.",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "high"
+    },
+    {
+      "amount": 80000,
+      "code": "CHARGE_WITHOUT_RECORD",
+      "date": "2026-02-20",
+      "id": "F02",
+      "line_ids": [
+        "X22"
+      ],
+      "message": "No clinical record supplied for Cobalt Anesthesia Group on 2026-02-20 to support 1 billed line(s) totaling $800.00. No dated records from this provider were supplied. Request the visit note, or dispute the charge.",
+      "provider": "Cobalt Anesthesia Group",
+      "provider_key": "cobaltanesthesiagroup",
+      "severity": "high"
+    },
+    {
+      "amount": 6500,
+      "code": "CHARGE_WITHOUT_RECORD",
+      "date": "2026-01-20",
+      "id": "F03",
+      "line_ids": [
+        "X13"
+      ],
+      "message": "No clinical record supplied for Elmstead Chiropractic on 2026-01-20 to support 1 billed line(s) totaling $65.00. Request the visit note, or dispute the charge.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "high"
+    },
+    {
+      "amount": 100000,
+      "code": "DUPLICATE_CHARGE",
+      "date": "2026-02-20",
+      "id": "F04",
+      "line_ids": [
+        "X05",
+        "X07"
+      ],
+      "message": "2 identical charges for Birchline Hospital on 2026-02-20: \"Room and board\" at $1,000.00 each (lines X05, X07). Different source files: a later statement may restate earlier charges; count once if so. Some codes are legitimately billed more than once a day; check units and modifiers. Possible overcharge $1,000.00.",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "high"
+    },
+    {
+      "amount": 2500,
+      "code": "LINE_MATH",
+      "date": "2026-01-12",
+      "id": "F05",
+      "line_ids": [
+        "X01"
+      ],
+      "message": "Line X01: 1 units x $150.00 = $150.00, but the line bills $175.00 (difference $25.00).",
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "severity": "high"
+    },
+    {
+      "amount": 1000,
+      "code": "PAYMENT_MATH",
+      "date": "",
+      "id": "F06",
+      "line_ids": [
+        "X02"
+      ],
+      "message": "Line X02: total paid $130.00 does not equal insurance $100.00 + patient $20.00 + other $0.00 = $120.00. Check for another payer.",
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "severity": "high"
+    },
+    {
+      "amount": 50000,
+      "code": "SUMMARY_MISMATCH",
+      "date": "",
+      "id": "F07",
+      "line_ids": [
+        "X08"
+      ],
+      "message": "Consolidated summary for Birchline Hospital does not match its bills: billed $2,500.00 in the summary vs $2,000.00 on the bills. The bills are counted; the summary is not added.",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "high"
+    },
+    {
+      "amount": 1000,
+      "code": "TOTAL_MISMATCH",
+      "date": "",
+      "id": "F08",
+      "line_ids": [
+        "X04"
+      ],
+      "message": "Statement totals for Alder Creek Urgent Care do not match the line items: billed $195.50 on the statement vs $185.50 from the lines.",
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "TREATMENT_GAP",
+      "date": "2026-04-25",
+      "id": "F09",
+      "line_ids": [
+        "X16",
+        "X15"
+      ],
+      "message": "103-day interval with no documented treatment from 2026-01-12 to 2026-04-25 (threshold 30 days). A gap in the produced records is not proof that no care occurred: check for missing records and for an explanation in the next note.",
+      "provider": "",
+      "provider_key": "",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "UNVERIFIED_SUMMARY",
+      "date": "",
+      "id": "F10",
+      "line_ids": [
+        "X10"
+      ],
+      "message": "Summary line X10 for Birchline Hospital has no verified consolidation quote, so it was not reconciled and not added. Confirm whether it restates these bills (leave it out) or is a separate account (re-type it as STATEMENT_TOTAL or BILL).",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "ENCOUNTER_BEFORE_LOSS",
+      "date": "2025-11-03",
+      "id": "F11",
+      "line_ids": [
+        "X14"
+      ],
+      "message": "1 encounter(s) dated before the date of loss 2026-01-10 (first: 2025-11-03 at Elmstead Chiropractic). Possible prior treatment of the same body parts, or a date error. Review.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "INVALID_AMOUNT",
+      "date": "",
+      "id": "F12",
+      "line_ids": [
+        "X12"
+      ],
+      "message": "Line X12: billed \"abc\" is not an amount; treated as unknown, not zero.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "INVALID_DATE",
+      "date": "",
+      "id": "F13",
+      "line_ids": [
+        "X12"
+      ],
+      "message": "Line X12: date \"2026-13-40\" is not a valid date (use YYYY-MM-DD).",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "INVALID_TYPE",
+      "date": "",
+      "id": "F14",
+      "line_ids": [
+        "X20"
+      ],
+      "message": "Line X20 has unknown record_type \"BOGUS\"; it was ignored. Use BILL, PAYMENT, STATEMENT_TOTAL, BILL_SUMMARY, RECORD or LIEN.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "MISSING_AMOUNT",
+      "date": "",
+      "id": "F15",
+      "line_ids": [
+        "X12"
+      ],
+      "message": "Line X12 has no billed amount. Unknown is not zero: totals for this provider stay unknown unless a statement total supplies them.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "PAYMENTS_UNKNOWN",
+      "date": "",
+      "id": "F16",
+      "line_ids": [],
+      "message": "No payment information for Birchline Hospital. Payments are unknown, not zero; request the payment ledger or EOBs.",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "PAYMENTS_UNKNOWN",
+      "date": "",
+      "id": "F17",
+      "line_ids": [],
+      "message": "No payment information for Cobalt Anesthesia Group. Payments are unknown, not zero; request the payment ledger or EOBs.",
+      "provider": "Cobalt Anesthesia Group",
+      "provider_key": "cobaltanesthesiagroup",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "PAYMENTS_UNKNOWN",
+      "date": "",
+      "id": "F18",
+      "line_ids": [],
+      "message": "No payment information for Fairmont Pain Clinic. Payments are unknown, not zero; request the payment ledger or EOBs.",
+      "provider": "Fairmont Pain Clinic",
+      "provider_key": "fairmontpainclinic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "PAYMENT_WITH_CHARGE",
+      "date": "",
+      "id": "F19",
+      "line_ids": [
+        "X19"
+      ],
+      "message": "Payment line X19 also carries a billed amount; the charge was ignored. Put charges on BILL lines.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "POSSIBLE_SAME_PROVIDER",
+      "date": "",
+      "id": "F20",
+      "line_ids": [],
+      "message": "\"Cobalt Anesthesia\" and \"Cobalt Anesthesia Group\" may be one provider spelled two ways, or a facility and its physician group (separate bills are normal). Check before merging; never merge on amount alone. One of them is billed only through a consolidated summary, which may restate the other's bills.",
+      "provider": "Cobalt Anesthesia",
+      "provider_key": "cobaltanesthesia",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "RECORD_AMOUNT_ONLY",
+      "date": "",
+      "id": "F21",
+      "line_ids": [
+        "X15"
+      ],
+      "message": "The only billing evidence for Fairmont Pain Clinic is an amount in a clinical record; it was counted. Request the itemized bill.",
+      "provider": "Fairmont Pain Clinic",
+      "provider_key": "fairmontpainclinic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "RECORD_WITHOUT_BILL",
+      "date": "2025-11-03",
+      "id": "F22",
+      "line_ids": [
+        "X14"
+      ],
+      "message": "Elmstead Chiropractic encounter on 2025-11-03 has no matching bill line. Request an itemized bill (or confirm there was no charge) so the specials are complete.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "SUMMARY_ONLY",
+      "date": "",
+      "id": "F23",
+      "line_ids": [
+        "X09"
+      ],
+      "message": "The only billing evidence for Cobalt Anesthesia is a consolidated summary; it is counted once. Request the underlying itemized bill.",
+      "provider": "Cobalt Anesthesia",
+      "provider_key": "cobaltanesthesia",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "UNVERIFIED_SUMMARY",
+      "date": "",
+      "id": "F24",
+      "line_ids": [
+        "X09"
+      ],
+      "message": "Summary line X09 is the only billing evidence for Cobalt Anesthesia and has no verified consolidation quote. It was counted; confirm it is not a restatement of bills that are missing from the file.",
+      "provider": "Cobalt Anesthesia",
+      "provider_key": "cobaltanesthesia",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "LIEN_AMOUNT_MISSING",
+      "date": "",
+      "id": "F25",
+      "line_ids": [
+        "X18"
+      ],
+      "message": "Lien line X18 has no asserted amount.",
+      "provider": "Gable State Medicaid",
+      "provider_key": "gablestatemedicaid",
+      "severity": "low"
+    },
+    {
+      "amount": null,
+      "code": "MISSING_DOS",
+      "date": "",
+      "id": "F26",
+      "line_ids": [
+        "X12"
+      ],
+      "message": "Line X12 has no date of service. Use the service date only, never the accident, statement or report date.",
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "severity": "low"
+    },
+    {
+      "amount": null,
+      "code": "NO_ITEMIZATION",
+      "date": "",
+      "id": "F27",
+      "line_ids": [
+        "X11"
+      ],
+      "message": "No itemized charges for Dunmore Labs; totals come from the statement. Request an itemized bill (dates, CPT codes) to check duplicates and records.",
+      "provider": "Dunmore Labs",
+      "provider_key": "dunmorelabs",
+      "severity": "low"
+    },
+    {
+      "amount": null,
+      "code": "PAYMENTS_UNKNOWN",
+      "date": "",
+      "id": "F28",
+      "line_ids": [],
+      "message": "No payment information for Cobalt Anesthesia. Payments are unknown, not zero; request the payment ledger or EOBs.",
+      "provider": "Cobalt Anesthesia",
+      "provider_key": "cobaltanesthesia",
+      "severity": "low"
+    },
+    {
+      "amount": null,
+      "code": "UNDATED_ENCOUNTER",
+      "date": "",
+      "id": "F29",
+      "line_ids": [
+        "X17"
+      ],
+      "message": "Encounter X17 has no visit date, so it cannot be placed in the chronology. A report or signature date is not a visit date.",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "low"
+    },
+    {
+      "amount": null,
+      "code": "CREDIT_BALANCE",
+      "date": "",
+      "id": "F30",
+      "line_ids": [],
+      "message": "Dunmore Labs shows a credit balance of $60.00; kept as stated, not clamped to zero.",
+      "provider": "Dunmore Labs",
+      "provider_key": "dunmorelabs",
+      "severity": "info"
+    },
+    {
+      "amount": null,
+      "code": "MIXED_ACCOUNTS",
+      "date": "",
+      "id": "F31",
+      "line_ids": [],
+      "message": "Some rows for Alder Creek Urgent Care have no account number, so all of this provider's rows were reconciled as one account.",
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "severity": "info"
+    },
+    {
+      "amount": null,
+      "code": "RECORD_AMOUNT_IGNORED",
+      "date": "",
+      "id": "F32",
+      "line_ids": [
+        "X16"
+      ],
+      "message": "Amounts in clinical records for Alder Creek Urgent Care were not added; that provider's bills are counted instead (a visit and its bill are not two charges).",
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "severity": "info"
+    },
+    {
+      "amount": null,
+      "code": "REPEATED_EXTRACTION",
+      "date": "2026-02-20",
+      "id": "F33",
+      "line_ids": [
+        "X06",
+        "X05"
+      ],
+      "message": "Line X06 repeats line X05 (same source file, page and line); counted once.",
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "severity": "info"
+    }
+  ],
+  "gaps": [
+    {
+      "days": 103,
+      "from": "2026-01-12",
+      "provider": "",
+      "provider_key": "",
+      "scope": "all",
+      "to": "2026-04-25"
+    }
+  ],
+  "liens": [
+    {
+      "asserted": null,
+      "description": "Lien notice, amount not stated",
+      "lienholder": "Gable State Medicaid",
+      "line_id": "X18",
+      "negotiated": null,
+      "source_file": "gable.txt",
+      "source_page": "1"
+    }
+  ],
+  "lines": [
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 17500,
+      "cpt": "99213",
+      "date_of_service": "2026-01-12",
+      "description": "Office visit",
+      "evidence_check": "",
+      "flags": [
+        "LINE_MATH"
+      ],
+      "icd10": "S13.4XXA",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X01",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": 15000,
+      "units": 100,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Payment",
+      "evidence_check": "",
+      "flags": [
+        "PAYMENT_MATH"
+      ],
+      "icd10": "",
+      "insurance_paid": 10000,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X02",
+      "other_paid": null,
+      "paid": 13000,
+      "paid_total": 13000,
+      "patient_paid": 2000,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "record_type": "PAYMENT",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "AC-1",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 1050,
+      "cpt": "99000",
+      "date_of_service": "2026-01-12",
+      "description": "Specimen handling",
+      "evidence_check": "",
+      "flags": [],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X03",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": 2000,
+      "balance": 3550,
+      "balance_computed": null,
+      "billed": 19550,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Statement totals",
+      "evidence_check": "",
+      "flags": [
+        "TOTAL_MISMATCH"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X04",
+      "other_paid": null,
+      "paid": 13000,
+      "paid_total": 13000,
+      "patient_paid": null,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "record_type": "STATEMENT_TOTAL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "cross-check",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "BH-9",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 100000,
+      "cpt": "",
+      "date_of_service": "2026-02-20",
+      "description": "Room and board",
+      "evidence_check": "",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD",
+        "DUPLICATE_CHARGE",
+        "REPEATED_EXTRACTION"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X05",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "record_type": "BILL",
+      "source_file": "bh_statement.pdf",
+      "source_line": "3",
+      "source_page": "1",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "BH-9",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 100000,
+      "cpt": "",
+      "date_of_service": "2026-02-20",
+      "description": "Room and board",
+      "evidence_check": "",
+      "flags": [
+        "REPEATED_EXTRACTION"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X06",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "record_type": "BILL",
+      "source_file": "bh_statement.pdf",
+      "source_line": "3",
+      "source_page": "1",
+      "status": "repeated-extraction",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "BH-9",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 100000,
+      "cpt": "",
+      "date_of_service": "2026-02-20",
+      "description": "Room and board",
+      "evidence_check": "",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD",
+        "DUPLICATE_CHARGE"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X07",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "record_type": "BILL",
+      "source_file": "bh_statement_v2.pdf",
+      "source_line": "3",
+      "source_page": "1",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "BH-9",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 250000,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Ledger",
+      "evidence_check": "keywords-only",
+      "flags": [
+        "SUMMARY_MISMATCH"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X08",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "record_type": "BILL_SUMMARY",
+      "source_file": "ledger.pdf",
+      "source_line": "",
+      "source_page": "2",
+      "status": "cross-check",
+      "summary_evidence": "This statement summarizes the underlying bills for the accounts below.",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": 80000,
+      "balance_computed": null,
+      "billed": 80000,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Account summary",
+      "evidence_check": "failed",
+      "flags": [
+        "SUMMARY_ONLY",
+        "UNVERIFIED_SUMMARY"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X09",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Cobalt Anesthesia",
+      "provider_key": "cobaltanesthesia",
+      "record_type": "BILL_SUMMARY",
+      "source_file": "ledger.pdf",
+      "source_line": "",
+      "source_page": "3",
+      "status": "primary",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "BH-9",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 200000,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Invoice total",
+      "evidence_check": "failed",
+      "flags": [
+        "UNVERIFIED_SUMMARY"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X10",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "record_type": "BILL_SUMMARY",
+      "source_file": "ledger.pdf",
+      "source_line": "",
+      "source_page": "4",
+      "status": "excluded",
+      "summary_evidence": "Invoice total",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": 0,
+      "balance": -6000,
+      "balance_computed": null,
+      "billed": 24000,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Statement totals",
+      "evidence_check": "",
+      "flags": [
+        "NO_ITEMIZATION"
+      ],
+      "icd10": "",
+      "insurance_paid": 30000,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X11",
+      "other_paid": null,
+      "paid": 30000,
+      "paid_total": 30000,
+      "patient_paid": 0,
+      "provider": "Dunmore Labs",
+      "provider_key": "dunmorelabs",
+      "record_type": "STATEMENT_TOTAL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "primary",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "98940",
+      "date_of_service": "",
+      "description": "Manipulation",
+      "evidence_check": "",
+      "flags": [
+        "INVALID_AMOUNT",
+        "INVALID_DATE",
+        "MISSING_AMOUNT",
+        "MISSING_DOS"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X12",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": 0,
+      "balance": 6500,
+      "balance_computed": 6500,
+      "billed": 6500,
+      "cpt": "98940",
+      "date_of_service": "2026-01-20",
+      "description": "Chiropractic manipulation",
+      "evidence_check": "",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X13",
+      "other_paid": null,
+      "paid": 0,
+      "paid_total": 0,
+      "patient_paid": null,
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "2025-11-03",
+      "description": "Chiropractic visit before the collision",
+      "evidence_check": "",
+      "flags": [
+        "ENCOUNTER_BEFORE_LOSS",
+        "RECORD_WITHOUT_BILL"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X14",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "record_type": "RECORD",
+      "source_file": "elm_notes.txt",
+      "source_line": "",
+      "source_page": "1",
+      "status": "encounter",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 40000,
+      "cpt": "",
+      "date_of_service": "2026-04-25",
+      "description": "Pain management consult",
+      "evidence_check": "",
+      "flags": [
+        "RECORD_AMOUNT_ONLY",
+        "TREATMENT_GAP"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X15",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Fairmont Pain Clinic",
+      "provider_key": "fairmontpainclinic",
+      "record_type": "RECORD",
+      "source_file": "fpc.txt",
+      "source_line": "",
+      "source_page": "1",
+      "status": "record-amount",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 17500,
+      "cpt": "",
+      "date_of_service": "2026-01-12",
+      "description": "Urgent care visit",
+      "evidence_check": "",
+      "flags": [
+        "RECORD_AMOUNT_IGNORED",
+        "TREATMENT_GAP"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X16",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "record_type": "RECORD",
+      "source_file": "ac.txt",
+      "source_line": "",
+      "source_page": "1",
+      "status": "encounter",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Discharge summary",
+      "evidence_check": "",
+      "flags": [
+        "UNDATED_ENCOUNTER"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X17",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "record_type": "RECORD",
+      "source_file": "bh_records.txt",
+      "source_line": "",
+      "source_page": "4",
+      "status": "encounter",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Lien notice, amount not stated",
+      "evidence_check": "",
+      "flags": [
+        "LIEN_AMOUNT_MISSING"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X18",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Gable State Medicaid",
+      "provider_key": "gablestatemedicaid",
+      "record_type": "LIEN",
+      "source_file": "gable.txt",
+      "source_line": "",
+      "source_page": "1",
+      "status": "lien-not-added",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Patient payment",
+      "evidence_check": "",
+      "flags": [
+        "PAYMENT_WITH_CHARGE"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X19",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": 5000,
+      "patient_paid": 5000,
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "record_type": "PAYMENT",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 1000,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Unknown row",
+      "evidence_check": "",
+      "flags": [
+        "INVALID_TYPE"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X20",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "record_type": "BOGUS",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "ignored",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 0,
+      "cpt": "A4550",
+      "date_of_service": "2026-01-12",
+      "description": "Supplies, \"kit\" line two",
+      "evidence_check": "",
+      "flags": [],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X01#2",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 80000,
+      "cpt": "00400",
+      "date_of_service": "2026-02-20",
+      "description": "Anesthesia services",
+      "evidence_check": "",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "X22",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Cobalt Anesthesia Group",
+      "provider_key": "cobaltanesthesiagroup",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    }
+  ],
+  "providers": [
+    {
+      "accounts": [
+        "BH-9"
+      ],
+      "adjustments": null,
+      "balance": null,
+      "balance_basis": "unknown",
+      "balance_computed": null,
+      "balance_stated": null,
+      "billed": 200000,
+      "billed_basis": "itemized",
+      "first_date": "2026-02-20",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD",
+        "DUPLICATE_CHARGE",
+        "PAYMENTS_UNKNOWN",
+        "REPEATED_EXTRACTION",
+        "SUMMARY_MISMATCH",
+        "UNDATED_ENCOUNTER",
+        "UNVERIFIED_SUMMARY"
+      ],
+      "insurance_paid": null,
+      "last_date": "2026-02-20",
+      "line_count": 2,
+      "other_paid": null,
+      "paid": null,
+      "patient_paid": null,
+      "provider": "Birchline Hospital",
+      "provider_key": "birchlinehospital",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": null,
+      "balance": 80000,
+      "balance_basis": "stated",
+      "balance_computed": null,
+      "balance_stated": 80000,
+      "billed": 80000,
+      "billed_basis": "summary",
+      "first_date": "",
+      "flags": [
+        "PAYMENTS_UNKNOWN",
+        "POSSIBLE_SAME_PROVIDER",
+        "SUMMARY_ONLY",
+        "UNVERIFIED_SUMMARY"
+      ],
+      "insurance_paid": null,
+      "last_date": "",
+      "line_count": 0,
+      "other_paid": null,
+      "paid": null,
+      "patient_paid": null,
+      "provider": "Cobalt Anesthesia",
+      "provider_key": "cobaltanesthesia",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": null,
+      "balance": null,
+      "balance_basis": "unknown",
+      "balance_computed": null,
+      "balance_stated": null,
+      "billed": 80000,
+      "billed_basis": "itemized",
+      "first_date": "2026-02-20",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD",
+        "PAYMENTS_UNKNOWN"
+      ],
+      "insurance_paid": null,
+      "last_date": "2026-02-20",
+      "line_count": 1,
+      "other_paid": null,
+      "paid": null,
+      "patient_paid": null,
+      "provider": "Cobalt Anesthesia Group",
+      "provider_key": "cobaltanesthesiagroup",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": null,
+      "balance": null,
+      "balance_basis": "unknown",
+      "balance_computed": null,
+      "balance_stated": null,
+      "billed": 40000,
+      "billed_basis": "itemized",
+      "first_date": "2026-04-25",
+      "flags": [
+        "PAYMENTS_UNKNOWN",
+        "RECORD_AMOUNT_ONLY"
+      ],
+      "insurance_paid": null,
+      "last_date": "2026-04-25",
+      "line_count": 1,
+      "other_paid": null,
+      "paid": null,
+      "patient_paid": null,
+      "provider": "Fairmont Pain Clinic",
+      "provider_key": "fairmontpainclinic",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": 0,
+      "balance": -6000,
+      "balance_basis": "stated",
+      "balance_computed": -6000,
+      "balance_stated": -6000,
+      "billed": 24000,
+      "billed_basis": "statement",
+      "first_date": "",
+      "flags": [
+        "CREDIT_BALANCE",
+        "NO_ITEMIZATION"
+      ],
+      "insurance_paid": 30000,
+      "last_date": "",
+      "line_count": 0,
+      "other_paid": null,
+      "paid": 30000,
+      "patient_paid": 0,
+      "provider": "Dunmore Labs",
+      "provider_key": "dunmorelabs",
+      "write_offs": null
+    },
+    {
+      "accounts": [
+        "AC-1"
+      ],
+      "adjustments": 2000,
+      "balance": 3550,
+      "balance_basis": "stated",
+      "balance_computed": 3550,
+      "balance_stated": 3550,
+      "billed": 18550,
+      "billed_basis": "itemized",
+      "first_date": "2026-01-12",
+      "flags": [
+        "LINE_MATH",
+        "MIXED_ACCOUNTS",
+        "PAYMENT_MATH",
+        "RECORD_AMOUNT_IGNORED",
+        "TOTAL_MISMATCH"
+      ],
+      "insurance_paid": 10000,
+      "last_date": "2026-01-12",
+      "line_count": 3,
+      "other_paid": null,
+      "paid": 13000,
+      "patient_paid": 2000,
+      "provider": "Alder Creek Urgent Care",
+      "provider_key": "aldercreekurgentcare",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": 0,
+      "balance": null,
+      "balance_basis": "unknown",
+      "balance_computed": null,
+      "balance_stated": null,
+      "billed": null,
+      "billed_basis": "",
+      "first_date": "2026-01-20",
+      "flags": [
+        "CHARGE_WITHOUT_RECORD",
+        "ENCOUNTER_BEFORE_LOSS",
+        "INVALID_AMOUNT",
+        "INVALID_DATE",
+        "INVALID_TYPE",
+        "MISSING_AMOUNT",
+        "MISSING_DOS",
+        "PAYMENT_WITH_CHARGE",
+        "RECORD_WITHOUT_BILL"
+      ],
+      "insurance_paid": null,
+      "last_date": "2026-01-20",
+      "line_count": 2,
+      "other_paid": null,
+      "paid": 5000,
+      "patient_paid": 5000,
+      "provider": "Elmstead Chiropractic",
+      "provider_key": "elmsteadchiropractic",
+      "write_offs": null
+    }
+  ],
+  "settings": {
+    "date_of_loss": "2026-01-10",
+    "gap_days": 30
+  },
+  "specials": {
+    "adjustments": null,
+    "balance": null,
+    "balance_computed": null,
+    "balance_differences": 0,
+    "billed": null,
+    "charges_without_records": 286500,
+    "insurance_paid": null,
+    "liens_asserted": null,
+    "liens_negotiated": null,
+    "other_paid": null,
+    "paid": null,
+    "patient_paid": null,
+    "possible_duplicates": 100000,
+    "providers_without_payments": [
+      "Birchline Hospital",
+      "Cobalt Anesthesia",
+      "Cobalt Anesthesia Group",
+      "Fairmont Pain Clinic"
+    ],
+    "unbilled_encounters": 1,
+    "write_offs": null
+  },
+  "tool": "medical-records-auditor/audit_ledger",
+  "totals": {
+    "adjustments": {
+      "amount": null,
+      "known_sum": 2000,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic"
+      ]
+    },
+    "balance": {
+      "amount": null,
+      "known_sum": 77550,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic",
+        "Elmstead Chiropractic"
+      ]
+    },
+    "balance_computed": {
+      "amount": null,
+      "known_sum": -2450,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic",
+        "Elmstead Chiropractic"
+      ]
+    },
+    "billed": {
+      "amount": null,
+      "known_sum": 442550,
+      "missing": [
+        "Elmstead Chiropractic"
+      ]
+    },
+    "insurance_paid": {
+      "amount": null,
+      "known_sum": 40000,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic",
+        "Elmstead Chiropractic"
+      ]
+    },
+    "other_paid": {
+      "amount": null,
+      "known_sum": 0,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic",
+        "Dunmore Labs",
+        "Alder Creek Urgent Care",
+        "Elmstead Chiropractic"
+      ]
+    },
+    "paid": {
+      "amount": null,
+      "known_sum": 48000,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic"
+      ]
+    },
+    "patient_paid": {
+      "amount": null,
+      "known_sum": 7000,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic"
+      ]
+    },
+    "write_offs": {
+      "amount": null,
+      "known_sum": 0,
+      "missing": [
+        "Birchline Hospital",
+        "Cobalt Anesthesia",
+        "Cobalt Anesthesia Group",
+        "Fairmont Pain Clinic",
+        "Dunmore Labs",
+        "Alder Creek Urgent Care",
+        "Elmstead Chiropractic"
+      ]
+    }
+  },
+  "version": "1.0.0"
+}

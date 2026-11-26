@@ -1,0 +1,6 @@
+provider,accounts,first_date,last_date,line_count,billed,insurance_paid,patient_paid,other_paid,paid,adjustments,write_offs,balance,balance_basis,balance_computed,flags
+Ivy Ridge Imaging,,2026-04-30,2026-04-30,1,2800.00,,,,0.00,0.00,,2800.00,stated,2800.00,
+Juniper Ambulance,,2026-01-25,2026-01-25,1,900.00,,,,,,,900.00,stated,,INITIAL_TREATMENT_DELAY;PAYMENTS_UNKNOWN
+Harrow Physical Therapy,,2026-02-01,2026-03-20,4,480.50,60.00,20.00,,170.00,40.00,,270.50,computed,270.50,BALANCE_MATH;DUPLICATE_CHARGE;INVALID_AMOUNT;PAYMENT_MATH
+Keel Surgical,,2026-05-01,2026-05-01,1,,,,,,,,,unknown,,MISSING_AMOUNT
+TOTAL,,,,7,,,,,,,,,,,

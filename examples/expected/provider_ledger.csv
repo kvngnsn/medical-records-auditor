@@ -1,0 +1,7 @@
+provider,accounts,first_date,last_date,line_count,billed,insurance_paid,patient_paid,other_paid,paid,adjustments,write_offs,balance,balance_basis,balance_computed,flags
+Bramblewood Emergency Hospital,BEH-55012,2026-03-02,2026-03-02,5,4743.00,2180.00,150.00,,2330.00,2213.00,,200.00,stated,200.00,POSSIBLE_SAME_PROVIDER;SUMMARY_RECONCILED
+Copperleaf Imaging Center,CIC-0458,2026-05-22,2026-05-22,1,3200.00,1150.00,0.00,,1150.00,1450.00,,800.00,stated,600.00,BALANCE_MATH
+Fernhollow Physical Therapy,FPT-3310,2026-03-16,2026-06-08,19,2225.00,960.00,0.00,,960.00,705.00,,560.00,stated,560.00,CHARGE_WITHOUT_RECORD;DUPLICATE_CHARGE
+Quillstone Orthopedics,QO-7781,2026-03-09,2026-05-18,3,945.00,0.00,0.00,,0.00,0.00,,945.00,stated,945.00,PROVIDER_GAP;RECORD_WITHOUT_BILL
+Bramblewood Emergency Physicians,BEP-20931,2026-03-02,2026-03-02,1,620.00,312.00,0.00,,312.00,248.00,,60.00,stated,60.00,
+TOTAL,,,,29,11733.00,4602.00,150.00,,4752.00,4616.00,,2565.00,,2365.00,

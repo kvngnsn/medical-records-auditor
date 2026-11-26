@@ -1,0 +1,710 @@
+{
+  "counts": {
+    "by_severity": {
+      "high": 6,
+      "info": 0,
+      "low": 1,
+      "medium": 2
+    },
+    "findings": 9,
+    "lines": 8
+  },
+  "encounter_basis": "bill dates",
+  "encounters": [
+    {
+      "date": "2026-01-25",
+      "description": "Billed service",
+      "line_ids": [
+        "R006"
+      ],
+      "provider": "Juniper Ambulance",
+      "provider_key": "juniperambulance",
+      "source_file": "",
+      "source_page": ""
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Billed service: 97110",
+      "line_ids": [
+        "R001"
+      ],
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "source_file": "",
+      "source_page": ""
+    },
+    {
+      "date": "2026-03-15",
+      "description": "Billed service: 97110",
+      "line_ids": [
+        "R002",
+        "R008"
+      ],
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "source_file": "",
+      "source_page": ""
+    },
+    {
+      "date": "2026-03-20",
+      "description": "Billed service: 97110",
+      "line_ids": [
+        "R003"
+      ],
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "source_file": "",
+      "source_page": ""
+    },
+    {
+      "date": "2026-04-30",
+      "description": "Billed service: 72148",
+      "line_ids": [
+        "R004"
+      ],
+      "provider": "Ivy Ridge Imaging",
+      "provider_key": "ivyridgeimaging",
+      "source_file": "",
+      "source_page": ""
+    },
+    {
+      "date": "2026-05-01",
+      "description": "Billed service: Surgery",
+      "line_ids": [
+        "R007"
+      ],
+      "provider": "Keel Surgical",
+      "provider_key": "keelsurgical",
+      "source_file": "",
+      "source_page": ""
+    }
+  ],
+  "findings": [
+    {
+      "amount": 1000,
+      "code": "BALANCE_MATH",
+      "date": "2026-03-15",
+      "id": "F01",
+      "line_ids": [
+        "R002"
+      ],
+      "message": "Line R002: stated balance $20.00 does not equal billed - paid - adjustments - write-offs = $10.00 (difference $10.00).",
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "severity": "high"
+    },
+    {
+      "amount": 12000,
+      "code": "DUPLICATE_CHARGE",
+      "date": "2026-03-15",
+      "id": "F02",
+      "line_ids": [
+        "R002",
+        "R008"
+      ],
+      "message": "2 identical charges for Harrow Physical Therapy on 2026-03-15: CPT 97110 at $120.00 each (lines R002, R008). Source files not recorded: confirm against the statements. Some codes are legitimately billed more than once a day; check units and modifiers. Possible overcharge $120.00.",
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "INITIAL_TREATMENT_DELAY",
+      "date": "2026-01-25",
+      "id": "F03",
+      "line_ids": [
+        "R006"
+      ],
+      "message": "First documented treatment on 2026-01-25 was 24 days after the date of loss 2026-01-01. Check for earlier care that is missing from the file.",
+      "provider": "Juniper Ambulance",
+      "provider_key": "juniperambulance",
+      "severity": "high"
+    },
+    {
+      "amount": 1000,
+      "code": "PAYMENT_MATH",
+      "date": "2026-03-15",
+      "id": "F04",
+      "line_ids": [
+        "R002"
+      ],
+      "message": "Line R002: total paid $90.00 does not equal insurance $60.00 + patient $20.00 + other $0.00 = $80.00. Check for another payer.",
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "TREATMENT_GAP",
+      "date": "2026-03-15",
+      "id": "F05",
+      "line_ids": [
+        "R001",
+        "R002",
+        "R008"
+      ],
+      "message": "42-day interval with no documented treatment from 2026-02-01 to 2026-03-15 (threshold 20 days). A gap in the produced records is not proof that no care occurred: check for missing records and for an explanation in the next note.",
+      "provider": "",
+      "provider_key": "",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "TREATMENT_GAP",
+      "date": "2026-04-30",
+      "id": "F06",
+      "line_ids": [
+        "R003",
+        "R004"
+      ],
+      "message": "41-day interval with no documented treatment from 2026-03-20 to 2026-04-30 (threshold 20 days). A gap in the produced records is not proof that no care occurred: check for missing records and for an explanation in the next note.",
+      "provider": "",
+      "provider_key": "",
+      "severity": "high"
+    },
+    {
+      "amount": null,
+      "code": "INVALID_AMOUNT",
+      "date": "",
+      "id": "F07",
+      "line_ids": [
+        "R008"
+      ],
+      "message": "Line R008: units \"x\" is not a number; treated as unknown.",
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "MISSING_AMOUNT",
+      "date": "2026-05-01",
+      "id": "F08",
+      "line_ids": [
+        "R007"
+      ],
+      "message": "Line R007 has no billed amount. Unknown is not zero: totals for this provider stay unknown unless a statement total supplies them.",
+      "provider": "Keel Surgical",
+      "provider_key": "keelsurgical",
+      "severity": "medium"
+    },
+    {
+      "amount": null,
+      "code": "PAYMENTS_UNKNOWN",
+      "date": "",
+      "id": "F09",
+      "line_ids": [],
+      "message": "No payment information for Juniper Ambulance. Payments are unknown, not zero; request the payment ledger or EOBs.",
+      "provider": "Juniper Ambulance",
+      "provider_key": "juniperambulance",
+      "severity": "low"
+    }
+  ],
+  "gaps": [
+    {
+      "days": 42,
+      "from": "2026-02-01",
+      "provider": "",
+      "provider_key": "",
+      "scope": "all",
+      "to": "2026-03-15"
+    },
+    {
+      "days": 41,
+      "from": "2026-03-20",
+      "provider": "",
+      "provider_key": "",
+      "scope": "all",
+      "to": "2026-04-30"
+    }
+  ],
+  "liens": [
+    {
+      "asserted": 150000,
+      "description": "Provider lien",
+      "lienholder": "Ivy Ridge Imaging",
+      "line_id": "R005",
+      "negotiated": 90000,
+      "source_file": "",
+      "source_page": ""
+    }
+  ],
+  "lines": [
+    {
+      "account": "",
+      "adjustments": 2000,
+      "balance": 2000,
+      "balance_computed": 2000,
+      "billed": 12000,
+      "cpt": "97110",
+      "date_of_service": "2026-02-01",
+      "description": "Therapeutic exercise",
+      "evidence_check": "",
+      "flags": [
+        "TREATMENT_GAP"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R001",
+      "other_paid": null,
+      "paid": 8000,
+      "paid_total": 8000,
+      "patient_paid": null,
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": 2000,
+      "balance": 2000,
+      "balance_computed": 1000,
+      "billed": 12000,
+      "cpt": "97110",
+      "date_of_service": "2026-03-15",
+      "description": "Therapeutic exercise",
+      "evidence_check": "",
+      "flags": [
+        "BALANCE_MATH",
+        "DUPLICATE_CHARGE",
+        "PAYMENT_MATH",
+        "TREATMENT_GAP"
+      ],
+      "icd10": "",
+      "insurance_paid": 6000,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R002",
+      "other_paid": null,
+      "paid": 9000,
+      "paid_total": 9000,
+      "patient_paid": 2000,
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": 12050,
+      "cpt": "97110",
+      "date_of_service": "2026-03-20",
+      "description": "Therapeutic exercise",
+      "evidence_check": "",
+      "flags": [
+        "TREATMENT_GAP"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R003",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": 8033,
+      "units": 150,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": 0,
+      "balance": 280000,
+      "balance_computed": 280000,
+      "billed": 280000,
+      "cpt": "72148",
+      "date_of_service": "2026-04-30",
+      "description": "MRI lumbar spine",
+      "evidence_check": "",
+      "flags": [
+        "TREATMENT_GAP"
+      ],
+      "icd10": "M54.50; S33.5XXA",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R004",
+      "other_paid": null,
+      "paid": 0,
+      "paid_total": 0,
+      "patient_paid": null,
+      "provider": "Ivy Ridge Imaging",
+      "provider_key": "ivyridgeimaging",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "",
+      "description": "Provider lien",
+      "evidence_check": "",
+      "flags": [],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": 150000,
+      "lien_negotiated": 90000,
+      "line_id": "R005",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Ivy Ridge Imaging",
+      "provider_key": "ivyridgeimaging",
+      "record_type": "LIEN",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "lien-not-added",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": 90000,
+      "balance_computed": null,
+      "billed": 90000,
+      "cpt": "",
+      "date_of_service": "2026-01-25",
+      "description": "",
+      "evidence_check": "",
+      "flags": [
+        "INITIAL_TREATMENT_DELAY"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R006",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Juniper Ambulance",
+      "provider_key": "juniperambulance",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": null,
+      "balance": null,
+      "balance_computed": null,
+      "billed": null,
+      "cpt": "",
+      "date_of_service": "2026-05-01",
+      "description": "Surgery",
+      "evidence_check": "",
+      "flags": [
+        "MISSING_AMOUNT"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R007",
+      "other_paid": null,
+      "paid": null,
+      "paid_total": null,
+      "patient_paid": null,
+      "provider": "Keel Surgical",
+      "provider_key": "keelsurgical",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    },
+    {
+      "account": "",
+      "adjustments": 0,
+      "balance": 12000,
+      "balance_computed": 12000,
+      "billed": 12000,
+      "cpt": "97110",
+      "date_of_service": "2026-03-15",
+      "description": "Therapeutic exercise",
+      "evidence_check": "",
+      "flags": [
+        "DUPLICATE_CHARGE",
+        "INVALID_AMOUNT",
+        "TREATMENT_GAP"
+      ],
+      "icd10": "",
+      "insurance_paid": null,
+      "lien_asserted": null,
+      "lien_negotiated": null,
+      "line_id": "R008",
+      "other_paid": null,
+      "paid": 0,
+      "paid_total": 0,
+      "patient_paid": null,
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "record_type": "BILL",
+      "source_file": "",
+      "source_line": "",
+      "source_page": "",
+      "status": "counted",
+      "summary_evidence": "",
+      "unit_price": null,
+      "units": null,
+      "write_offs": null
+    }
+  ],
+  "providers": [
+    {
+      "accounts": [],
+      "adjustments": 0,
+      "balance": 280000,
+      "balance_basis": "stated",
+      "balance_computed": 280000,
+      "balance_stated": 280000,
+      "billed": 280000,
+      "billed_basis": "itemized",
+      "first_date": "2026-04-30",
+      "flags": [],
+      "insurance_paid": null,
+      "last_date": "2026-04-30",
+      "line_count": 1,
+      "other_paid": null,
+      "paid": 0,
+      "patient_paid": null,
+      "provider": "Ivy Ridge Imaging",
+      "provider_key": "ivyridgeimaging",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": null,
+      "balance": 90000,
+      "balance_basis": "stated",
+      "balance_computed": null,
+      "balance_stated": 90000,
+      "billed": 90000,
+      "billed_basis": "itemized",
+      "first_date": "2026-01-25",
+      "flags": [
+        "INITIAL_TREATMENT_DELAY",
+        "PAYMENTS_UNKNOWN"
+      ],
+      "insurance_paid": null,
+      "last_date": "2026-01-25",
+      "line_count": 1,
+      "other_paid": null,
+      "paid": null,
+      "patient_paid": null,
+      "provider": "Juniper Ambulance",
+      "provider_key": "juniperambulance",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": 4000,
+      "balance": 27050,
+      "balance_basis": "computed",
+      "balance_computed": 27050,
+      "balance_stated": null,
+      "billed": 48050,
+      "billed_basis": "itemized",
+      "first_date": "2026-02-01",
+      "flags": [
+        "BALANCE_MATH",
+        "DUPLICATE_CHARGE",
+        "INVALID_AMOUNT",
+        "PAYMENT_MATH"
+      ],
+      "insurance_paid": 6000,
+      "last_date": "2026-03-20",
+      "line_count": 4,
+      "other_paid": null,
+      "paid": 17000,
+      "patient_paid": 2000,
+      "provider": "Harrow Physical Therapy",
+      "provider_key": "harrowphysicaltherapy",
+      "write_offs": null
+    },
+    {
+      "accounts": [],
+      "adjustments": null,
+      "balance": null,
+      "balance_basis": "unknown",
+      "balance_computed": null,
+      "balance_stated": null,
+      "billed": null,
+      "billed_basis": "",
+      "first_date": "2026-05-01",
+      "flags": [
+        "MISSING_AMOUNT"
+      ],
+      "insurance_paid": null,
+      "last_date": "2026-05-01",
+      "line_count": 1,
+      "other_paid": null,
+      "paid": null,
+      "patient_paid": null,
+      "provider": "Keel Surgical",
+      "provider_key": "keelsurgical",
+      "write_offs": null
+    }
+  ],
+  "settings": {
+    "date_of_loss": "2026-01-01",
+    "gap_days": 20
+  },
+  "specials": {
+    "adjustments": null,
+    "balance": null,
+    "balance_computed": null,
+    "balance_differences": 1000,
+    "billed": null,
+    "charges_without_records": 0,
+    "insurance_paid": null,
+    "liens_asserted": 150000,
+    "liens_negotiated": 90000,
+    "other_paid": null,
+    "paid": null,
+    "patient_paid": null,
+    "possible_duplicates": 12000,
+    "providers_without_payments": [
+      "Juniper Ambulance",
+      "Keel Surgical"
+    ],
+    "unbilled_encounters": 0,
+    "write_offs": null
+  },
+  "tool": "medical-records-auditor/audit_ledger",
+  "totals": {
+    "adjustments": {
+      "amount": null,
+      "known_sum": 4000,
+      "missing": [
+        "Juniper Ambulance",
+        "Keel Surgical"
+      ]
+    },
+    "balance": {
+      "amount": null,
+      "known_sum": 397050,
+      "missing": [
+        "Keel Surgical"
+      ]
+    },
+    "balance_computed": {
+      "amount": null,
+      "known_sum": 307050,
+      "missing": [
+        "Juniper Ambulance",
+        "Keel Surgical"
+      ]
+    },
+    "billed": {
+      "amount": null,
+      "known_sum": 418050,
+      "missing": [
+        "Keel Surgical"
+      ]
+    },
+    "insurance_paid": {
+      "amount": null,
+      "known_sum": 6000,
+      "missing": [
+        "Ivy Ridge Imaging",
+        "Juniper Ambulance",
+        "Keel Surgical"
+      ]
+    },
+    "other_paid": {
+      "amount": null,
+      "known_sum": 0,
+      "missing": [
+        "Ivy Ridge Imaging",
+        "Juniper Ambulance",
+        "Harrow Physical Therapy",
+        "Keel Surgical"
+      ]
+    },
+    "paid": {
+      "amount": null,
+      "known_sum": 17000,
+      "missing": [
+        "Juniper Ambulance",
+        "Keel Surgical"
+      ]
+    },
+    "patient_paid": {
+      "amount": null,
+      "known_sum": 2000,
+      "missing": [
+        "Ivy Ridge Imaging",
+        "Juniper Ambulance",
+        "Keel Surgical"
+      ]
+    },
+    "write_offs": {
+      "amount": null,
+      "known_sum": 0,
+      "missing": [
+        "Ivy Ridge Imaging",
+        "Juniper Ambulance",
+        "Harrow Physical Therapy",
+        "Keel Surgical"
+      ]
+    }
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,24 @@
+﻿Line ID,Type,Provider Name,Account,DOS,CPT,ICD-10,Description,Qty,Unit Price,Charges,Insurance Paid,Patient Paid,Other Paid,Total Paid,Adjustments,Write-offs,Balance Due,Asserted Amount,Negotiated Amount,Evidence,File,Page,Source Line
+X01,BILL,Alder Creek Urgent Care,,01/12/2026,99213,s13.4xxa,Office visit,1,150.00,175.00,,,,,,,,,,,,,
+X02,PAYMENT,Alder Creek Urgent Care,,,,,Payment,,,,100.00,20.00,,130.00,,,,,,,,,
+X03,BILL,Alder Creek Urgent Care,AC-1,2026-01-12,99000,,Specimen handling,,,$10.50,,,,,,,,,,,,,
+X04,STATEMENT_TOTAL,Alder Creek Urgent Care,,,,,Statement totals,,,195.50,,,,130.00,20.00,,35.50,,,,,,
+X05,BILL,Birchline Hospital,BH-9,2026-02-20,,,Room and board,,,"1,000.00",,,,,,,,,,,bh_statement.pdf,1,3
+X06,BILL,Birchline Hospital,BH-9,2026-02-20,,,Room and board,,,"1,000.00",,,,,,,,,,,bh_statement.pdf,1,3
+X07,BILL,Birchline Hospital,BH-9,2026-02-20,,,Room and board,,,1000,,,,,,,,,,,bh_statement_v2.pdf,1,3
+X08,BILL_SUMMARY,Birchline Hospital,BH-9,,,,Ledger,,,2500.00,,,,,,,,,,This statement summarizes the underlying bills for the accounts below.,ledger.pdf,2,
+X09,BILL_SUMMARY,Cobalt Anesthesia,,,,,Account summary,,,800.00,,,,,,,800.00,,,,ledger.pdf,3,
+X10,BILL_SUMMARY,Birchline Hospital,BH-9,,,,Invoice total,,,2000.00,,,,,,,,,,Invoice total,ledger.pdf,4,
+X11,STATEMENT_TOTAL,Dunmore Labs,,,,,Statement totals,,,240.00,300.00,0,,300.00,0,,(60.00),,,,,,
+X12,BILL,Elmstead Chiropractic,,2026-13-40,98940,,Manipulation,,,abc,,,,,,,,,,,,,
+X13,BILL,Elmstead Chiropractic,,2026-01-20,98940,,Chiropractic manipulation,,,65,,,,0,0,,65,,,,,,
+X14,RECORD,Elmstead Chiropractic,,2025-11-03,,,Chiropractic visit before the collision,,,,,,,,,,,,,,elm_notes.txt,1,
+X15,RECORD,Fairmont Pain Clinic,,2026-04-25,,,Pain management consult,,,400.00,,,,,,,,,,,fpc.txt,1,
+X16,RECORD,Alder Creek Urgent Care,,2026-01-12,,,Urgent care visit,,,175.00,,,,,,,,,,,ac.txt,1,
+X17,RECORD,Birchline Hospital,,,,,Discharge summary,,,,,,,,,,,,,,bh_records.txt,4,
+X18,LIEN,Gable State Medicaid,,,,,"Lien notice, amount not stated",,,,,,,,,,,,,,gable.txt,1,
+X19,PAYMENT,Elmstead Chiropractic,,,,,Patient payment,,,50.00,,50.00,,,,,,,,,,,
+X20,BOGUS,Elmstead Chiropractic,,,,,Unknown row,,,10.00,,,,,,,,,,,,,
+X01,BILL,Alder Creek Urgent Care,,2026-01-12,A4550,,"Supplies, ""kit""
+line two",,,0.00,,,,,,,,,,,,,
+X22,BILL,Cobalt Anesthesia Group,,2026-02-20,00400,,Anesthesia services,,,800.00,,,,,,,,,,,,,
